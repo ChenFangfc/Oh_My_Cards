@@ -1,19 +1,26 @@
 # Card rule change watch
 
-Generated 2026-12-09T21:29:05.534Z · window since 2026-10-31
+Generated 2026-12-10T23:16:43.843Z · window since 2026-10-31
 
-2 feed items mention a catalog card alongside change language.
+3 feed items mention a catalog card alongside change language.
 
-### Delta Stays Amex Offer: Get $100 back on $600+ spend (stacks with credits) There s currently a targeted Amex Offer that can save you $100 after spending $600+ o
+### (Repost: 20% Back) Maximizing The StubHub $300 Credit On Chase Sapphire Reserve Card 
 
-- feed: Frequent Miler · published Wed, 09 Dec 2026 16:45:38 +0000
-- cards: #9 American Express Platinum
+- feed: Doctor of Credit · published Thu, 10 Dec 2026 14:24:58 +0000
+- cards: #2 Chase Sapphire Reserve
 - signals: credit
-- https://frequentmiler.com/delta-stays-amex-offer-get-100-back-on-600-spend/
+- https://www.doctorofcredit.com/maximizing-the-stubhub-300-credit-on-chase-sapphire-reserve-card/
 
-### How Does the American Express Platinum Card $200 Annual Travel Credit Work? The $200 annual travel credit is a popular feature on the American Express Platinum 
+### Chase Aeroplan Card: Earn 5,000 bonus points for adding an authorized user Chase is running a promotion for Aeroplan credit card holders that gives them 5,000 b
 
-- feed: Prince of Travel · published Tue, 08 Dec 2026 19:20:36 GMT
-- cards: #9 American Express Platinum, #57 American Express Business Platinum
+- feed: Frequent Miler · published Thu, 10 Dec 2026 14:45:15 +0000
+- cards: #66 Aeroplan Card
 - signals: credit
-- https://princeoftravel.com/guides/american-express-platinum-200-annual-travel-credit/
+- https://frequentmiler.com/chase-aeroplan-card-earn-5000-bonus-points-for-adding-an-authorized-user/
+
+### Robinhood Gold card open for applications (3% cash back everywhere) A couple of years ago, the online brokerage Robinhood released a credit card that offers a f
+
+- feed: Frequent Miler · published Wed, 09 Dec 2026 22:07:07 +0000
+- cards: #8 American Express Gold Card, #46 Robinhood Gold Card
+- signals: credit
+- https://frequentmiler.com/robinhood-gold-card-open-for-applications/
