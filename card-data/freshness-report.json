@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-15T03:02:56.841Z",
+  "generatedAt": "2026-12-21T16:29:12.850Z",
   "rulesetVersion": "2026.11.01.13",
   "cardCount": 189,
   "crawled": 189,
-  "reachable": 181,
+  "reachable": 180,
   "findings": [
     {
       "kind": "PRODUCT_DISCONTINUED",
@@ -107,13 +107,9 @@
       "cardName": "Chase Sapphire Preferred",
       "issuer": "Chase",
       "url": "https://creditcards.chase.com/rewards-credit-cards/sapphire/preferred",
-      "detail": "Page text changed since 2026-12-07 in terms that affect card rules.",
+      "detail": "Page text changed since 2026-12-15 in terms that affect card rules.",
       "changedTerms": [
-        "annual fee (9 -> 7)",
-        "points (51 -> 46)",
-        "miles (1 -> 0)",
-        "cash back (5 -> 3)",
-        "foreign transaction (8 -> 4)"
+        "no longer (2 -> 1)"
       ]
     },
     {
@@ -123,16 +119,33 @@
       "cardName": "Chase Sapphire Reserve",
       "issuer": "Chase",
       "url": "https://creditcards.chase.com/rewards-credit-cards/sapphire/reserve",
-      "detail": "Page text changed since 2026-12-07 in terms that affect card rules.",
+      "detail": "Page text changed since 2026-12-15 in terms that affect card rules.",
       "changedTerms": [
-        "annual fee (10 -> 8)",
-        "statement credit (66 -> 61)",
-        "points (80 -> 68)",
-        "miles (3 -> 0)",
-        "cash back (5 -> 3)",
-        "lounge (33 -> 29)",
-        "foreign transaction (7 -> 3)",
-        "priority pass (14 -> 12)"
+        "annual fee (8 -> 10)",
+        "statement credit (61 -> 66)",
+        "points (68 -> 80)",
+        "miles (0 -> 3)",
+        "cash back (3 -> 5)",
+        "lounge (29 -> 33)",
+        "foreign transaction (3 -> 7)",
+        "authorized user (21 -> 22)",
+        "priority pass (12 -> 14)"
+      ]
+    },
+    {
+      "kind": "CONTENT_CHANGED",
+      "severity": "medium",
+      "cardId": 3,
+      "cardName": "Chase Freedom Unlimited",
+      "issuer": "Chase",
+      "url": "https://creditcards.chase.com/cash-back-credit-cards/freedom/unlimited",
+      "detail": "Page text changed since 2026-12-15 in terms that affect card rules.",
+      "changedTerms": [
+        "annual fee (12 -> 10)",
+        "statement credit (2 -> 0)",
+        "points (18 -> 16)",
+        "cash back (43 -> 33)",
+        "foreign transaction (5 -> 3)"
       ]
     },
     {
@@ -142,14 +155,9 @@
       "cardName": "Chase Freedom Flex",
       "issuer": "Chase",
       "url": "https://creditcards.chase.com/cash-back-credit-cards/freedom/flex",
-      "detail": "Page text changed since 2026-12-07 in terms that affect card rules.",
+      "detail": "Page text changed since 2026-12-15 in terms that affect card rules.",
       "changedTerms": [
-        "annual fee (10 -> 12)",
-        "statement credit (0 -> 2)",
-        "points (16 -> 18)",
-        "cash back (47 -> 60)",
-        "bonus (20 -> 23)",
-        "foreign transaction (7 -> 9)"
+        "annual fee (12 -> 14)"
       ]
     },
     {
@@ -171,13 +179,32 @@
     {
       "kind": "CONTENT_CHANGED",
       "severity": "medium",
+      "cardId": 12,
+      "cardName": "Capital One Venture X",
+      "issuer": "Capital One",
+      "url": "https://www.capitalone.com/credit-cards/venture-x/",
+      "detail": "Page text changed since 2026-12-15 in terms that affect card rules.",
+      "changedTerms": [
+        "points (2 -> 1)",
+        "cash back (2 -> 1)",
+        "bonus (2 -> 6)",
+        "lounge (15 -> 7)",
+        "global entry (0 -> 1)",
+        "tsa precheck (0 -> 1)",
+        "authorized user (4 -> 0)",
+        "priority pass (4 -> 2)"
+      ]
+    },
+    {
+      "kind": "CONTENT_CHANGED",
+      "severity": "medium",
       "cardId": 13,
       "cardName": "Capital One Venture Rewards",
       "issuer": "Capital One",
       "url": "https://www.capitalone.com/credit-cards/venture/",
-      "detail": "Page text changed since 2026-12-07 in terms that affect card rules.",
+      "detail": "Page text changed since 2026-12-15 in terms that affect card rules.",
       "changedTerms": [
-        "miles (22 -> 24)"
+        "miles (24 -> 23)"
       ]
     },
     {
@@ -189,12 +216,24 @@
       "detail": "dataConfidence is \"needs-review\" — these rules were never confirmed against an issuer source."
     },
     {
+      "kind": "CONTENT_CHANGED",
+      "severity": "medium",
+      "cardId": 18,
+      "cardName": "Discover it Miles",
+      "issuer": "Capital One / Discover",
+      "url": "https://www.discover.com/credit-cards/travel/",
+      "detail": "Page text changed since 2026-12-15 in terms that affect card rules.",
+      "changedTerms": [
+        "miles (49 -> 48)"
+      ]
+    },
+    {
       "kind": "STALE_REVIEW",
       "severity": "medium",
       "cardId": 19,
       "cardName": "Wells Fargo Active Cash",
       "issuer": "Wells Fargo",
-      "detail": "Last reviewed 2026-05-17 (212 days ago); review budget is 90 days."
+      "detail": "Last reviewed 2026-05-17 (218 days ago); review budget is 90 days."
     },
     {
       "kind": "PAGE_GONE",
@@ -208,40 +247,16 @@
     {
       "kind": "CONTENT_CHANGED",
       "severity": "medium",
-      "cardId": 27,
-      "cardName": "United Explorer Card",
-      "issuer": "Chase / United Airlines",
-      "url": "https://creditcards.chase.com/travel-credit-cards/united/united-explorer",
-      "detail": "Page text changed since 2026-12-07 in terms that affect card rules.",
+      "cardId": 29,
+      "cardName": "Southwest Rapid Rewards Plus",
+      "issuer": "Chase / Southwest Airlines",
+      "url": "https://creditcards.chase.com/travel-credit-cards/southwest/plus",
+      "detail": "Page text changed since 2026-12-15 in terms that affect card rules.",
       "changedTerms": [
-        "annual fee (10 -> 12)",
-        "statement credit (32 -> 41)",
-        "points (1 -> 2)",
-        "miles (69 -> 88)",
-        "cash back (3 -> 5)",
-        "global entry (5 -> 7)",
-        "tsa precheck (6 -> 8)",
-        "foreign transaction (3 -> 8)"
-      ]
-    },
-    {
-      "kind": "CONTENT_CHANGED",
-      "severity": "medium",
-      "cardId": 28,
-      "cardName": "United Quest Card",
-      "issuer": "Chase / United Airlines",
-      "url": "https://creditcards.chase.com/travel-credit-cards/united/united-quest",
-      "detail": "Page text changed since 2026-12-07 in terms that affect card rules.",
-      "changedTerms": [
-        "annual fee (10 -> 12)",
-        "statement credit (29 -> 40)",
-        "points (8 -> 11)",
-        "miles (77 -> 96)",
-        "cash back (3 -> 5)",
-        "bonus (30 -> 33)",
-        "global entry (4 -> 6)",
-        "tsa precheck (5 -> 7)",
-        "foreign transaction (3 -> 8)"
+        "annual fee (8 -> 9)",
+        "points (58 -> 44)",
+        "bonus (17 -> 13)",
+        "authorized user (7 -> 8)"
       ]
     },
     {
@@ -251,12 +266,26 @@
       "cardName": "Southwest Rapid Rewards Priority",
       "issuer": "Chase / Southwest Airlines",
       "url": "https://creditcards.chase.com/travel-credit-cards/southwest/priority",
-      "detail": "Page text changed since 2026-12-07 in terms that affect card rules.",
+      "detail": "Page text changed since 2026-12-15 in terms that affect card rules.",
       "changedTerms": [
-        "annual fee (8 -> 6)",
-        "points (65 -> 63)",
-        "cash back (5 -> 3)",
-        "foreign transaction (9 -> 5)"
+        "annual fee (6 -> 7)",
+        "points (63 -> 48)",
+        "bonus (17 -> 13)",
+        "authorized user (8 -> 9)"
+      ]
+    },
+    {
+      "kind": "CONTENT_CHANGED",
+      "severity": "medium",
+      "cardId": 36,
+      "cardName": "Marriott Bonvoy Boundless",
+      "issuer": "Chase / Marriott Bonvoy",
+      "url": "https://creditcards.chase.com/travel-credit-cards/marriott-bonvoy/boundless",
+      "detail": "Page text changed since 2026-12-15 in terms that affect card rules.",
+      "changedTerms": [
+        "annual fee (11 -> 13)",
+        "cash back (3 -> 5)",
+        "foreign transaction (4 -> 8)"
       ]
     },
     {
@@ -266,11 +295,14 @@
       "cardName": "World of Hyatt Credit Card",
       "issuer": "Chase / Hyatt",
       "url": "https://creditcards.chase.com/travel-credit-cards/world-of-hyatt-credit-card",
-      "detail": "Page text changed since 2026-12-07 in terms that affect card rules.",
+      "detail": "Page text changed since 2026-12-15 in terms that affect card rules.",
       "changedTerms": [
-        "annual fee (10 -> 8)",
-        "cash back (5 -> 3)",
-        "foreign transaction (8 -> 4)"
+        "annual fee (8 -> 10)",
+        "points (38 -> 59)",
+        "cash back (3 -> 5)",
+        "bonus (33 -> 54)",
+        "foreign transaction (4 -> 8)",
+        "authorized user (14 -> 13)"
       ]
     },
     {
@@ -280,16 +312,16 @@
       "cardName": "IHG One Rewards Premier",
       "issuer": "Chase / IHG",
       "url": "https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/premier",
-      "detail": "Page text changed since 2026-12-07 in terms that affect card rules.",
+      "detail": "Page text changed since 2026-12-15 in terms that affect card rules.",
       "changedTerms": [
-        "annual fee (9 -> 11)",
-        "statement credit (14 -> 20)",
-        "points (78 -> 83)",
-        "cash back (3 -> 5)",
-        "bonus (23 -> 25)",
-        "global entry (6 -> 10)",
-        "tsa precheck (7 -> 11)",
-        "foreign transaction (4 -> 8)"
+        "annual fee (11 -> 9)",
+        "statement credit (20 -> 14)",
+        "points (83 -> 78)",
+        "cash back (5 -> 3)",
+        "bonus (25 -> 23)",
+        "global entry (10 -> 6)",
+        "tsa precheck (11 -> 7)",
+        "foreign transaction (8 -> 4)"
       ]
     },
     {
@@ -303,50 +335,65 @@
     {
       "kind": "CONTENT_CHANGED",
       "severity": "medium",
-      "cardId": 46,
-      "cardName": "Robinhood Gold Card",
-      "issuer": "Robinhood",
-      "url": "https://robinhood.com/creditcard",
-      "detail": "Page text changed since 2026-12-07 in terms that affect card rules.",
-      "changedTerms": [
-        "cash back (4 -> 3)"
-      ]
-    },
-    {
-      "kind": "CONTENT_CHANGED",
-      "severity": "medium",
-      "cardId": 50,
-      "cardName": "Prime Visa",
-      "issuer": "Chase / Amazon",
-      "url": "https://creditcards.chase.com/cash-back-credit-cards/amazon-prime-rewards",
-      "detail": "Page text changed since 2026-12-07 in terms that affect card rules.",
+      "cardId": 47,
+      "cardName": "Chase Ink Business Preferred",
+      "issuer": "Chase",
+      "url": "https://creditcards.chase.com/business-credit-cards/ink/business-preferred",
+      "detail": "Page text changed since 2026-12-15 in terms that affect card rules.",
       "changedTerms": [
         "annual fee (8 -> 6)",
-        "points (20 -> 19)",
-        "cash back (6 -> 3)",
-        "foreign transaction (7 -> 4)"
+        "statement credit (1 -> 0)",
+        "points (43 -> 31)",
+        "cash back (8 -> 3)",
+        "foreign transaction (9 -> 4)"
       ]
     },
     {
       "kind": "CONTENT_CHANGED",
       "severity": "medium",
-      "cardId": 52,
-      "cardName": "United Club Card",
-      "issuer": "Chase / United Airlines",
-      "url": "https://creditcards.chase.com/travel-credit-cards/united/club-infinite",
-      "detail": "Page text changed since 2026-12-07 in terms that affect card rules.",
+      "cardId": 48,
+      "cardName": "Chase Ink Business Cash",
+      "issuer": "Chase",
+      "url": "https://creditcards.chase.com/business-credit-cards/ink/cash",
+      "detail": "Page text changed since 2026-12-15 in terms that affect card rules.",
       "changedTerms": [
-        "annual fee (12 -> 10)",
-        "statement credit (40 -> 29)",
-        "points (9 -> 4)",
-        "miles (95 -> 75)",
-        "cash back (5 -> 3)",
-        "bonus (33 -> 30)",
-        "lounge (6 -> 5)",
-        "global entry (6 -> 4)",
-        "tsa precheck (7 -> 5)",
-        "foreign transaction (8 -> 3)",
-        "authorized user (33 -> 26)"
+        "annual fee (10 -> 8)",
+        "statement credit (1 -> 0)",
+        "points (16 -> 14)",
+        "cash back (42 -> 37)",
+        "foreign transaction (5 -> 3)"
+      ]
+    },
+    {
+      "kind": "CONTENT_CHANGED",
+      "severity": "medium",
+      "cardId": 49,
+      "cardName": "Chase Ink Business Unlimited",
+      "issuer": "Chase",
+      "url": "https://creditcards.chase.com/business-credit-cards/ink/unlimited",
+      "detail": "Page text changed since 2026-12-15 in terms that affect card rules.",
+      "changedTerms": [
+        "annual fee (10 -> 8)",
+        "statement credit (1 -> 0)",
+        "points (16 -> 14)",
+        "cash back (31 -> 26)",
+        "foreign transaction (5 -> 3)"
+      ]
+    },
+    {
+      "kind": "CONTENT_CHANGED",
+      "severity": "medium",
+      "cardId": 51,
+      "cardName": "United Gateway Card",
+      "issuer": "Chase / United Airlines",
+      "url": "https://creditcards.chase.com/travel-credit-cards/united/united-gateway",
+      "detail": "Page text changed since 2026-12-15 in terms that affect card rules.",
+      "changedTerms": [
+        "annual fee (12 -> 14)",
+        "statement credit (4 -> 6)",
+        "miles (64 -> 85)",
+        "cash back (3 -> 5)",
+        "foreign transaction (4 -> 9)"
       ]
     },
     {
@@ -356,12 +403,14 @@
       "cardName": "Southwest Rapid Rewards Premier",
       "issuer": "Chase / Southwest Airlines",
       "url": "https://creditcards.chase.com/travel-credit-cards/southwest/premier",
-      "detail": "Page text changed since 2026-12-07 in terms that affect card rules.",
+      "detail": "Page text changed since 2026-12-15 in terms that affect card rules.",
       "changedTerms": [
-        "annual fee (6 -> 8)",
-        "points (62 -> 64)",
-        "cash back (3 -> 5)",
-        "foreign transaction (5 -> 9)"
+        "annual fee (8 -> 7)",
+        "points (64 -> 47)",
+        "cash back (5 -> 3)",
+        "bonus (17 -> 13)",
+        "foreign transaction (9 -> 5)",
+        "authorized user (7 -> 8)"
       ]
     },
     {
@@ -371,26 +420,11 @@
       "cardName": "Marriott Bonvoy Bold",
       "issuer": "Chase / Marriott",
       "url": "https://creditcards.chase.com/travel-credit-cards/marriott-bonvoy/bold",
-      "detail": "Page text changed since 2026-12-07 in terms that affect card rules.",
+      "detail": "Page text changed since 2026-12-15 in terms that affect card rules.",
       "changedTerms": [
-        "annual fee (6 -> 8)",
-        "cash back (3 -> 5)",
-        "foreign transaction (4 -> 8)"
-      ]
-    },
-    {
-      "kind": "CONTENT_CHANGED",
-      "severity": "medium",
-      "cardId": 55,
-      "cardName": "IHG One Rewards Credit Card",
-      "issuer": "Chase / IHG",
-      "url": "https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/one-rewards",
-      "detail": "Page text changed since 2026-12-07 in terms that affect card rules.",
-      "changedTerms": [
-        "annual fee (8 -> 10)",
-        "points (72 -> 74)",
-        "cash back (3 -> 5)",
-        "foreign transaction (4 -> 8)"
+        "annual fee (8 -> 6)",
+        "cash back (5 -> 3)",
+        "foreign transaction (8 -> 4)"
       ]
     },
     {
@@ -399,7 +433,7 @@
       "cardId": 59,
       "cardName": "Hilton Honors American Express",
       "issuer": "American Express / Hilton",
-      "detail": "Last reviewed 2026-05-17 (212 days ago); review budget is 90 days."
+      "detail": "Last reviewed 2026-05-17 (218 days ago); review budget is 90 days."
     },
     {
       "kind": "STALE_REVIEW",
@@ -407,7 +441,7 @@
       "cardId": 61,
       "cardName": "Citi / AAdvantage MileUp",
       "issuer": "Citi / American Airlines",
-      "detail": "Last reviewed 2026-05-19 (210 days ago); review budget is 90 days."
+      "detail": "Last reviewed 2026-05-19 (216 days ago); review budget is 90 days."
     },
     {
       "kind": "PAGE_REDIRECTED",
@@ -439,18 +473,13 @@
       "detail": "dataConfidence is \"needs-review\" — these rules were never confirmed against an issuer source."
     },
     {
-      "kind": "CONTENT_CHANGED",
+      "kind": "PAGE_GONE",
       "severity": "medium",
       "cardId": 64,
       "cardName": "Hawaiian Airlines World Elite Mastercard",
       "issuer": "Barclays / Hawaiian Airlines",
       "url": "https://yourmileagemayvary.com/2026/10/01/hawaiian-airlines-card-atmos-rewards/",
-      "detail": "Page text changed since 2026-12-07 in terms that affect card rules.",
-      "changedTerms": [
-        "miles (7 -> 8)",
-        "lounge (3 -> 4)",
-        "priority pass (1 -> 0)"
-      ]
+      "detail": "Request failed after retries: AbortError: This operation was aborted"
     },
     {
       "kind": "LOW_CONFIDENCE",
@@ -459,18 +488,6 @@
       "cardName": "AAdvantage Aviator Red World Elite",
       "issuer": "Barclays / American Airlines",
       "detail": "dataConfidence is \"needs-review\" — these rules were never confirmed against an issuer source."
-    },
-    {
-      "kind": "CONTENT_CHANGED",
-      "severity": "medium",
-      "cardId": 65,
-      "cardName": "AAdvantage Aviator Red World Elite",
-      "issuer": "Barclays / American Airlines",
-      "url": "https://cards.barclaycardus.com/",
-      "detail": "Page text changed since 2026-12-07 in terms that affect card rules.",
-      "changedTerms": [
-        "bonus (3 -> 1)"
-      ]
     },
     {
       "kind": "LOW_CONFIDENCE",
@@ -487,20 +504,6 @@
       "cardName": "Discover it Student Cash Back",
       "issuer": "Capital One / Discover",
       "detail": "dataConfidence is \"needs-review\" — these rules were never confirmed against an issuer source."
-    },
-    {
-      "kind": "CONTENT_CHANGED",
-      "severity": "medium",
-      "cardId": 70,
-      "cardName": "Discover it Student Cash Back",
-      "issuer": "Capital One / Discover",
-      "url": "https://www.discover.com/credit-cards/student-credit-card/it-card/",
-      "detail": "Page text changed since 2026-12-07 in terms that affect card rules.",
-      "changedTerms": [
-        "statement credit (1 -> 4)",
-        "cash back (29 -> 30)",
-        "bonus (1 -> 5)"
-      ]
     },
     {
       "kind": "LOW_CONFIDENCE",
@@ -535,7 +538,7 @@
       "cardId": 76,
       "cardName": "Target Circle Credit Card",
       "issuer": "TD Bank / Target",
-      "detail": "Last reviewed 2026-05-17 (212 days ago); review budget is 90 days."
+      "detail": "Last reviewed 2026-05-17 (218 days ago); review budget is 90 days."
     },
     {
       "kind": "LOW_CONFIDENCE",
@@ -546,12 +549,25 @@
       "detail": "dataConfidence is \"needs-review\" — these rules were never confirmed against an issuer source."
     },
     {
+      "kind": "CONTENT_CHANGED",
+      "severity": "medium",
+      "cardId": 81,
+      "cardName": "Scotiabank Passport Visa Infinite +",
+      "issuer": "Scotiabank",
+      "url": "https://www.scotiabank.com/ca/en/personal/credit-cards/visa/passport-infinite-card.html",
+      "detail": "Page text changed since 2026-12-15 in terms that affect card rules.",
+      "changedTerms": [
+        "points (103 -> 102)",
+        "bonus (62 -> 53)"
+      ]
+    },
+    {
       "kind": "STALE_REVIEW",
       "severity": "medium",
       "cardId": 82,
       "cardName": "BMO eclipse Visa Infinite",
       "issuer": "BMO",
-      "detail": "Last reviewed 2026-05-17 (212 days ago); review budget is 90 days."
+      "detail": "Last reviewed 2026-05-17 (218 days ago); review budget is 90 days."
     },
     {
       "kind": "PAGE_GONE",
@@ -561,18 +577,6 @@
       "issuer": "BMO",
       "url": "https://www.bmo.com/main/personal/credit-cards/bmo-eclipse-visa-infinite/",
       "detail": "Request failed after retries: AbortError: This operation was aborted"
-    },
-    {
-      "kind": "CONTENT_CHANGED",
-      "severity": "medium",
-      "cardId": 83,
-      "cardName": "CIBC Aventura Visa Infinite",
-      "issuer": "CIBC",
-      "url": "https://www.cibc.com/en/personal-banking/credit-cards/all-credit-cards/aventura-visa-infinite-card.html",
-      "detail": "Page text changed since 2026-12-07 in terms that affect card rules.",
-      "changedTerms": [
-        "points (82 -> 75)"
-      ]
     },
     {
       "kind": "LOW_CONFIDENCE",
@@ -597,7 +601,7 @@
       "cardId": 89,
       "cardName": "American Express Blue Business Cash",
       "issuer": "American Express",
-      "detail": "Last reviewed 2026-05-21 (208 days ago); review budget is 90 days."
+      "detail": "Last reviewed 2026-05-21 (214 days ago); review budget is 90 days."
     },
     {
       "kind": "STALE_REVIEW",
@@ -605,7 +609,7 @@
       "cardId": 90,
       "cardName": "American Express Blue Business Plus",
       "issuer": "American Express",
-      "detail": "Last reviewed 2026-05-21 (208 days ago); review budget is 90 days."
+      "detail": "Last reviewed 2026-05-21 (214 days ago); review budget is 90 days."
     },
     {
       "kind": "STALE_REVIEW",
@@ -613,7 +617,7 @@
       "cardId": 92,
       "cardName": "Chase Slate Credit Card",
       "issuer": "Chase",
-      "detail": "Last reviewed 2026-05-18 (211 days ago); review budget is 90 days."
+      "detail": "Last reviewed 2026-05-18 (217 days ago); review budget is 90 days."
     },
     {
       "kind": "PAGE_REDIRECTED",
@@ -628,50 +632,19 @@
     {
       "kind": "CONTENT_CHANGED",
       "severity": "medium",
-      "cardId": 92,
-      "cardName": "Chase Slate Credit Card",
-      "issuer": "Chase",
-      "url": "https://creditcards.chase.com/no-annual-fee-credit-cards/slate-credit-cards",
-      "detail": "Page text changed since 2026-12-07 in terms that affect card rules.",
+      "cardId": 94,
+      "cardName": "United Business Card",
+      "issuer": "Chase / United Airlines",
+      "url": "https://creditcards.chase.com/business-credit-cards/united/united-business-card",
+      "detail": "Page text changed since 2026-12-15 in terms that affect card rules.",
       "changedTerms": [
-        "annual fee (8 -> 10)",
-        "statement credit (0 -> 1)",
-        "cash back (3 -> 6)",
-        "foreign transaction (3 -> 5)"
-      ]
-    },
-    {
-      "kind": "CONTENT_CHANGED",
-      "severity": "medium",
-      "cardId": 93,
-      "cardName": "Chase Ink Business Premier",
-      "issuer": "Chase",
-      "url": "https://creditcards.chase.com/business-credit-cards/ink/premier",
-      "detail": "Page text changed since 2026-12-07 in terms that affect card rules.",
-      "changedTerms": [
-        "annual fee (7 -> 9)",
-        "statement credit (0 -> 1)",
-        "points (14 -> 16)",
-        "cash back (39 -> 44)",
-        "foreign transaction (3 -> 5)"
-      ]
-    },
-    {
-      "kind": "CONTENT_CHANGED",
-      "severity": "medium",
-      "cardId": 95,
-      "cardName": "World of Hyatt Business Credit Card",
-      "issuer": "Chase / Hyatt",
-      "url": "https://creditcards.chase.com/business-credit-cards/world-of-hyatt/hyatt-business-card",
-      "detail": "Page text changed since 2026-12-07 in terms that affect card rules.",
-      "changedTerms": [
-        "annual fee (10 -> 8)",
-        "statement credit (7 -> 5)",
-        "points (57 -> 54)",
-        "miles (4 -> 2)",
+        "annual fee (12 -> 10)",
+        "statement credit (42 -> 30)",
+        "points (6 -> 5)",
+        "miles (82 -> 62)",
         "cash back (5 -> 3)",
-        "bonus (53 -> 52)",
-        "foreign transaction (9 -> 4)"
+        "bonus (27 -> 25)",
+        "foreign transaction (8 -> 3)"
       ]
     },
     {
@@ -681,29 +654,12 @@
       "cardName": "Southwest Rapid Rewards Performance Business",
       "issuer": "Chase / Southwest Airlines",
       "url": "https://creditcards.chase.com/business-credit-cards/southwest/performance-business",
-      "detail": "Page text changed since 2026-12-07 in terms that affect card rules.",
+      "detail": "Page text changed since 2026-12-15 in terms that affect card rules.",
       "changedTerms": [
-        "annual fee (9 -> 7)",
-        "points (37 -> 35)",
-        "cash back (5 -> 3)",
-        "foreign transaction (9 -> 4)"
-      ]
-    },
-    {
-      "kind": "CONTENT_CHANGED",
-      "severity": "medium",
-      "cardId": 98,
-      "cardName": "Capital One VentureOne Rewards",
-      "issuer": "Capital One",
-      "url": "https://www.capitalone.com/credit-cards/ventureone/",
-      "detail": "Page text changed since 2026-12-07 in terms that affect card rules.",
-      "changedTerms": [
-        "annual fee (4 -> 3)",
-        "miles (12 -> 26)",
-        "cash back (2 -> 1)",
-        "bonus (5 -> 3)",
-        "foreign transaction (1 -> 2)",
-        "authorized user (0 -> 2)"
+        "annual fee (7 -> 9)",
+        "points (35 -> 37)",
+        "cash back (3 -> 5)",
+        "foreign transaction (4 -> 9)"
       ]
     },
     {
@@ -712,7 +668,7 @@
       "cardId": 101,
       "cardName": "Citi Simplicity Card",
       "issuer": "Citi",
-      "detail": "Last reviewed 2026-05-18 (211 days ago); review budget is 90 days."
+      "detail": "Last reviewed 2026-05-18 (217 days ago); review budget is 90 days."
     },
     {
       "kind": "STALE_REVIEW",
@@ -720,23 +676,7 @@
       "cardId": 102,
       "cardName": "Citi Diamond Preferred Card",
       "issuer": "Citi",
-      "detail": "Last reviewed 2026-05-18 (211 days ago); review budget is 90 days."
-    },
-    {
-      "kind": "CONTENT_CHANGED",
-      "severity": "medium",
-      "cardId": 108,
-      "cardName": "Wells Fargo Autograph Journey",
-      "issuer": "Wells Fargo",
-      "url": "https://creditcards.wellsfargo.com/autograph-journey-visa-credit-card/",
-      "detail": "Page text changed since 2026-12-07 in terms that affect card rules.",
-      "changedTerms": [
-        "annual fee (6 -> 10)",
-        "points (51 -> 49)",
-        "cash back (4 -> 3)",
-        "bonus (11 -> 18)",
-        "foreign transaction (6 -> 1)"
-      ]
+      "detail": "Last reviewed 2026-05-18 (217 days ago); review budget is 90 days."
     },
     {
       "kind": "LOW_CONFIDENCE",
@@ -784,12 +724,25 @@
       "observedValue": "0, 295"
     },
     {
+      "kind": "CONTENT_CHANGED",
+      "severity": "medium",
+      "cardId": 116,
+      "cardName": "Navy Federal cashRewards Plus",
+      "issuer": "Navy Federal Credit Union",
+      "url": "https://www.navyfederal.org/loans-cards/credit-cards/cash-rewards.html",
+      "detail": "Page text changed since 2026-12-15 in terms that affect card rules.",
+      "changedTerms": [
+        "cash back (20 -> 19)",
+        "foreign transaction (3 -> 4)"
+      ]
+    },
+    {
       "kind": "STALE_REVIEW",
       "severity": "medium",
       "cardId": 117,
       "cardName": "Navy Federal More Rewards American Express",
       "issuer": "Navy Federal Credit Union",
-      "detail": "Last reviewed 2026-05-18 (211 days ago); review budget is 90 days."
+      "detail": "Last reviewed 2026-05-18 (217 days ago); review budget is 90 days."
     },
     {
       "kind": "LOW_CONFIDENCE",
@@ -814,31 +767,9 @@
       "cardName": "Hawaiian Airlines Business Mastercard",
       "issuer": "Barclays / Hawaiian Airlines",
       "url": "https://frequentmiler.com/hawaiian-airlines-cards-issued-by-barclays-still-available-for-now/",
-      "detail": "Page text changed since 2026-12-07 in terms that affect card rules.",
+      "detail": "Page text changed since 2026-12-15 in terms that affect card rules.",
       "changedTerms": [
-        "bonus (8 -> 9)"
-      ]
-    },
-    {
-      "kind": "CONTENT_CHANGED",
-      "severity": "medium",
-      "cardId": 125,
-      "cardName": "Chase Sapphire Reserve for Business",
-      "issuer": "Chase",
-      "url": "https://creditcards.chase.com/business-credit-cards/sapphire/reserve",
-      "detail": "Page text changed since 2026-12-07 in terms that affect card rules.",
-      "changedTerms": [
-        "annual fee (9 -> 11)",
-        "statement credit (63 -> 75)",
-        "points (60 -> 64)",
-        "miles (0 -> 2)",
-        "cash back (3 -> 5)",
-        "bonus (7 -> 8)",
-        "lounge (30 -> 41)",
-        "global entry (5 -> 6)",
-        "tsa precheck (6 -> 7)",
-        "foreign transaction (3 -> 7)",
-        "priority pass (13 -> 17)"
+        "bonus (9 -> 8)"
       ]
     },
     {
@@ -847,7 +778,7 @@
       "cardId": 127,
       "cardName": "SoFi Unlimited 2% Credit Card",
       "issuer": "SoFi",
-      "detail": "Last reviewed 2026-05-19 (210 days ago); review budget is 90 days."
+      "detail": "Last reviewed 2026-05-19 (216 days ago); review budget is 90 days."
     },
     {
       "kind": "STALE_REVIEW",
@@ -855,7 +786,7 @@
       "cardId": 128,
       "cardName": "SoFi Everyday Cash Rewards Credit Card",
       "issuer": "SoFi",
-      "detail": "Last reviewed 2026-05-19 (210 days ago); review budget is 90 days."
+      "detail": "Last reviewed 2026-05-19 (216 days ago); review budget is 90 days."
     },
     {
       "kind": "STALE_REVIEW",
@@ -863,7 +794,7 @@
       "cardId": 129,
       "cardName": "Venmo Visa Signature Credit Card",
       "issuer": "Venmo / Synchrony",
-      "detail": "Last reviewed 2026-05-18 (211 days ago); review budget is 90 days."
+      "detail": "Last reviewed 2026-05-18 (217 days ago); review budget is 90 days."
     },
     {
       "kind": "STALE_REVIEW",
@@ -871,7 +802,7 @@
       "cardId": 130,
       "cardName": "Alliant Cashback Visa Signature",
       "issuer": "Alliant Credit Union",
-      "detail": "Last reviewed 2026-05-19 (210 days ago); review budget is 90 days."
+      "detail": "Last reviewed 2026-05-19 (216 days ago); review budget is 90 days."
     },
     {
       "kind": "STALE_REVIEW",
@@ -879,20 +810,7 @@
       "cardId": 131,
       "cardName": "Wells Fargo Signify Business Cash",
       "issuer": "Wells Fargo",
-      "detail": "Last reviewed 2026-05-19 (210 days ago); review budget is 90 days."
-    },
-    {
-      "kind": "CONTENT_CHANGED",
-      "severity": "medium",
-      "cardId": 131,
-      "cardName": "Wells Fargo Signify Business Cash",
-      "issuer": "Wells Fargo",
-      "url": "https://creditcards.wellsfargo.com/business-credit-cards/signify-business-cash-credit-card/",
-      "detail": "Page text changed since 2026-12-07 in terms that affect card rules.",
-      "changedTerms": [
-        "annual fee (11 -> 15)",
-        "bonus (4 -> 6)"
-      ]
+      "detail": "Last reviewed 2026-05-19 (216 days ago); review budget is 90 days."
     },
     {
       "kind": "LOW_CONFIDENCE",
@@ -919,19 +837,7 @@
       "cardId": 136,
       "cardName": "Verizon Visa Card",
       "issuer": "Verizon / Synchrony",
-      "detail": "Last reviewed 2026-05-21 (208 days ago); review budget is 90 days."
-    },
-    {
-      "kind": "CONTENT_CHANGED",
-      "severity": "medium",
-      "cardId": 137,
-      "cardName": "AAA Daily Advantage Visa Signature",
-      "issuer": "AAA / Comenity Capital Bank",
-      "url": "https://mwg.aaa.com/credit-card",
-      "detail": "Page text changed since 2026-12-07 in terms that affect card rules.",
-      "changedTerms": [
-        "cash back (29 -> 28)"
-      ]
+      "detail": "Last reviewed 2026-05-21 (214 days ago); review budget is 90 days."
     },
     {
       "kind": "STALE_REVIEW",
@@ -939,7 +845,22 @@
       "cardId": 139,
       "cardName": "FNBO Evergreen Rewards Visa",
       "issuer": "FNBO",
-      "detail": "Last reviewed 2026-05-18 (211 days ago); review budget is 90 days."
+      "detail": "Last reviewed 2026-05-18 (217 days ago); review budget is 90 days."
+    },
+    {
+      "kind": "CONTENT_CHANGED",
+      "severity": "medium",
+      "cardId": 139,
+      "cardName": "FNBO Evergreen Rewards Visa",
+      "issuer": "FNBO",
+      "url": "https://www.fnbo.com/personal-banking/credit-cards/evergreen/",
+      "detail": "Page text changed since 2026-12-15 in terms that affect card rules.",
+      "changedTerms": [
+        "annual fee (0 -> 1)",
+        "points (0 -> 1)",
+        "cash back (2 -> 3)",
+        "bonus (0 -> 1)"
+      ]
     },
     {
       "kind": "STALE_REVIEW",
@@ -947,7 +868,20 @@
       "cardId": 140,
       "cardName": "FNBO Getaway",
       "issuer": "FNBO",
-      "detail": "Last reviewed 2026-05-19 (210 days ago); review budget is 90 days."
+      "detail": "Last reviewed 2026-05-19 (216 days ago); review budget is 90 days."
+    },
+    {
+      "kind": "CONTENT_CHANGED",
+      "severity": "medium",
+      "cardId": 140,
+      "cardName": "FNBO Getaway",
+      "issuer": "FNBO",
+      "url": "https://www.fnbo.com/personal-banking/credit-cards/getaway",
+      "detail": "Page text changed since 2026-12-15 in terms that affect card rules.",
+      "changedTerms": [
+        "annual fee (0 -> 1)",
+        "points (1 -> 2)"
+      ]
     },
     {
       "kind": "STALE_REVIEW",
@@ -955,7 +889,7 @@
       "cardId": 141,
       "cardName": "PenFed Power Cash Rewards Visa Signature",
       "issuer": "PenFed Credit Union",
-      "detail": "Last reviewed 2026-05-18 (211 days ago); review budget is 90 days."
+      "detail": "Last reviewed 2026-05-18 (217 days ago); review budget is 90 days."
     },
     {
       "kind": "STALE_REVIEW",
@@ -963,7 +897,7 @@
       "cardId": 142,
       "cardName": "PenFed Platinum Rewards Visa Signature",
       "issuer": "PenFed Credit Union",
-      "detail": "Last reviewed 2026-05-18 (211 days ago); review budget is 90 days."
+      "detail": "Last reviewed 2026-05-18 (217 days ago); review budget is 90 days."
     },
     {
       "kind": "LOW_CONFIDENCE",
@@ -974,24 +908,12 @@
       "detail": "dataConfidence is \"needs-review\" — these rules were never confirmed against an issuer source."
     },
     {
-      "kind": "CONTENT_CHANGED",
-      "severity": "medium",
-      "cardId": 144,
-      "cardName": "TD Cash Credit Card",
-      "issuer": "TD Bank",
-      "url": "https://www.td.com/us/en/personal-banking/credit-cards/cash-card",
-      "detail": "Page text changed since 2026-12-07 in terms that affect card rules.",
-      "changedTerms": [
-        "annual fee (6 -> 5)"
-      ]
-    },
-    {
       "kind": "STALE_REVIEW",
       "severity": "medium",
       "cardId": 145,
       "cardName": "TD Clear Visa Platinum",
       "issuer": "TD Bank",
-      "detail": "Last reviewed 2026-05-18 (211 days ago); review budget is 90 days."
+      "detail": "Last reviewed 2026-05-18 (217 days ago); review budget is 90 days."
     },
     {
       "kind": "STALE_REVIEW",
@@ -999,7 +921,7 @@
       "cardId": 149,
       "cardName": "Bread Cashback American Express",
       "issuer": "Bread Financial / Comenity Capital Bank",
-      "detail": "Last reviewed 2026-05-18 (211 days ago); review budget is 90 days."
+      "detail": "Last reviewed 2026-05-18 (217 days ago); review budget is 90 days."
     },
     {
       "kind": "PAGE_GONE",
@@ -1016,7 +938,7 @@
       "cardId": 151,
       "cardName": "American Express Business Green Rewards",
       "issuer": "American Express",
-      "detail": "Last reviewed 2026-05-18 (211 days ago); review budget is 90 days."
+      "detail": "Last reviewed 2026-05-18 (217 days ago); review budget is 90 days."
     },
     {
       "kind": "STALE_REVIEW",
@@ -1024,7 +946,26 @@
       "cardId": 157,
       "cardName": "Capital One Spark 1% Classic",
       "issuer": "Capital One",
-      "detail": "Last reviewed 2026-05-18 (211 days ago); review budget is 90 days."
+      "detail": "Last reviewed 2026-05-18 (217 days ago); review budget is 90 days."
+    },
+    {
+      "kind": "CONTENT_CHANGED",
+      "severity": "medium",
+      "cardId": 158,
+      "cardName": "IHG One Rewards Business Credit Card",
+      "issuer": "Chase / IHG",
+      "url": "https://creditcards.chase.com/business-credit-cards/IHG/business",
+      "detail": "Page text changed since 2026-12-15 in terms that affect card rules.",
+      "changedTerms": [
+        "annual fee (12 -> 10)",
+        "statement credit (31 -> 22)",
+        "points (85 -> 79)",
+        "miles (3 -> 2)",
+        "cash back (5 -> 3)",
+        "global entry (10 -> 6)",
+        "tsa precheck (11 -> 7)",
+        "foreign transaction (9 -> 4)"
+      ]
     },
     {
       "kind": "CONTENT_CHANGED",
@@ -1033,16 +974,16 @@
       "cardName": "United Club Business Card",
       "issuer": "Chase / United",
       "url": "https://creditcards.chase.com/business-credit-cards/united/united-club-business",
-      "detail": "Page text changed since 2026-12-07 in terms that affect card rules.",
+      "detail": "Page text changed since 2026-12-15 in terms that affect card rules.",
       "changedTerms": [
-        "annual fee (11 -> 13)",
-        "statement credit (30 -> 42)",
-        "points (6 -> 7)",
-        "miles (69 -> 88)",
-        "cash back (3 -> 5)",
-        "lounge (5 -> 6)",
-        "foreign transaction (3 -> 8)",
-        "authorized user (21 -> 22)"
+        "annual fee (13 -> 11)",
+        "statement credit (42 -> 30)",
+        "points (7 -> 6)",
+        "miles (88 -> 69)",
+        "cash back (5 -> 3)",
+        "lounge (6 -> 5)",
+        "foreign transaction (8 -> 3)",
+        "authorized user (22 -> 21)"
       ]
     },
     {
@@ -1051,7 +992,7 @@
       "cardId": 161,
       "cardName": "Bank of America Business Advantage Unlimited Cash Rewards",
       "issuer": "Bank of America",
-      "detail": "Last reviewed 2026-05-19 (210 days ago); review budget is 90 days."
+      "detail": "Last reviewed 2026-05-19 (216 days ago); review budget is 90 days."
     },
     {
       "kind": "LOW_CONFIDENCE",
@@ -1083,7 +1024,7 @@
       "cardId": 169,
       "cardName": "BECU Cash Back Visa",
       "issuer": "BECU",
-      "detail": "Last reviewed 2026-05-19 (210 days ago); review budget is 90 days."
+      "detail": "Last reviewed 2026-05-19 (216 days ago); review budget is 90 days."
     },
     {
       "kind": "PAGE_REDIRECTED",
@@ -1101,7 +1042,7 @@
       "cardId": 170,
       "cardName": "BECU Low Rate Visa",
       "issuer": "BECU",
-      "detail": "Last reviewed 2026-05-19 (210 days ago); review budget is 90 days."
+      "detail": "Last reviewed 2026-05-19 (216 days ago); review budget is 90 days."
     },
     {
       "kind": "PAGE_REDIRECTED",
@@ -1128,16 +1069,16 @@
       "cardName": "IHG One Rewards Premier Select Credit Card",
       "issuer": "Chase / IHG",
       "url": "https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/premier-select",
-      "detail": "Page text changed since 2026-12-07 in terms that affect card rules.",
+      "detail": "Page text changed since 2026-12-15 in terms that affect card rules.",
       "changedTerms": [
-        "annual fee (12 -> 10)",
-        "statement credit (22 -> 14)",
-        "points (81 -> 76)",
-        "cash back (5 -> 3)",
-        "bonus (25 -> 23)",
-        "global entry (12 -> 6)",
-        "tsa precheck (13 -> 7)",
-        "foreign transaction (8 -> 4)"
+        "annual fee (10 -> 12)",
+        "statement credit (14 -> 22)",
+        "points (76 -> 81)",
+        "cash back (3 -> 5)",
+        "bonus (23 -> 25)",
+        "global entry (6 -> 12)",
+        "tsa precheck (7 -> 13)",
+        "foreign transaction (4 -> 8)"
       ]
     },
     {
@@ -1146,7 +1087,7 @@
       "cardId": 7,
       "cardName": "Citi Custom Cash",
       "issuer": "Citi",
-      "detail": "Last reviewed 2026-08-06 (131 days ago); review budget is 90 days."
+      "detail": "Last reviewed 2026-08-06 (137 days ago); review budget is 90 days."
     },
     {
       "kind": "STALE_REVIEW",
@@ -1154,7 +1095,7 @@
       "cardId": 65,
       "cardName": "AAdvantage Aviator Red World Elite",
       "issuer": "Barclays / American Airlines",
-      "detail": "Last reviewed 2026-08-06 (131 days ago); review budget is 90 days."
+      "detail": "Last reviewed 2026-08-06 (137 days ago); review budget is 90 days."
     },
     {
       "kind": "STALE_REVIEW",
@@ -1162,7 +1103,7 @@
       "cardId": 77,
       "cardName": "Capital One Walmart Rewards (legacy)",
       "issuer": "Capital One / Walmart",
-      "detail": "Last reviewed 2026-08-06 (131 days ago); review budget is 90 days."
+      "detail": "Last reviewed 2026-08-06 (137 days ago); review budget is 90 days."
     },
     {
       "kind": "STALE_REVIEW",
@@ -1170,7 +1111,7 @@
       "cardId": 107,
       "cardName": "Bank of America Customized Cash Rewards Secured",
       "issuer": "Bank of America",
-      "detail": "Last reviewed 2026-08-07 (130 days ago); review budget is 90 days."
+      "detail": "Last reviewed 2026-08-07 (136 days ago); review budget is 90 days."
     },
     {
       "kind": "STALE_REVIEW",
@@ -1178,7 +1119,7 @@
       "cardId": 109,
       "cardName": "Wells Fargo Attune",
       "issuer": "Wells Fargo",
-      "detail": "Last reviewed 2026-08-06 (131 days ago); review budget is 90 days."
+      "detail": "Last reviewed 2026-08-06 (137 days ago); review budget is 90 days."
     },
     {
       "kind": "STALE_REVIEW",
@@ -1186,7 +1127,7 @@
       "cardId": 112,
       "cardName": "U.S. Bank Shopper Cash Rewards Visa Signature",
       "issuer": "U.S. Bank",
-      "detail": "Last reviewed 2026-08-06 (131 days ago); review budget is 90 days."
+      "detail": "Last reviewed 2026-08-06 (137 days ago); review budget is 90 days."
     },
     {
       "kind": "PAGE_BLOCKED",
@@ -1221,7 +1162,7 @@
       "cardId": 166,
       "cardName": "Capital One Spark 2X Miles",
       "issuer": "Capital One",
-      "detail": "Last reviewed 2026-08-06 (131 days ago); review budget is 90 days."
+      "detail": "Last reviewed 2026-08-06 (137 days ago); review budget is 90 days."
     },
     {
       "kind": "STALE_REVIEW",
@@ -1229,26 +1170,26 @@
       "cardId": 167,
       "cardName": "Capital One Spark 1.5X Miles Select",
       "issuer": "Capital One",
-      "detail": "Last reviewed 2026-08-06 (131 days ago); review budget is 90 days."
+      "detail": "Last reviewed 2026-08-06 (137 days ago); review budget is 90 days."
     }
   ],
   "stats": {
     "byKind": {
       "PRODUCT_DISCONTINUED": 2,
       "ANNUAL_FEE_MISMATCH": 10,
-      "CONTENT_CHANGED": 32,
+      "CONTENT_CHANGED": 28,
       "LOW_CONFIDENCE": 22,
       "STALE_REVIEW": 36,
-      "PAGE_GONE": 5,
+      "PAGE_GONE": 6,
       "PAGE_REDIRECTED": 6,
       "PAGE_BLOCKED": 3
     },
     "bySeverity": {
       "high": 9,
-      "medium": 96,
+      "medium": 93,
       "low": 11
     },
     "stalestReviewDate": "2026-05-17",
-    "medianReviewAgeDays": 45
+    "medianReviewAgeDays": 51
   }
 }
