@@ -1,5 +1,12 @@
 # Card rule change watch
 
-Generated 2026-12-21T16:29:11.822Z · window since 2026-10-31
+Generated 2026-12-22T14:27:22.921Z · window since 2026-10-31
 
-No feed items matched a catalog card with change language in this window.
+1 feed items mention a catalog card alongside change language.
+
+### (Update)[Reports] Lululemon Gift Cards No Longer Trigger American Express Platinum Statement Credit (YMMV) 
+
+- feed: Doctor of Credit · published Mon, 21 Dec 2026 17:00:32 +0000
+- cards: #9 American Express Platinum
+- signals: no longer, credit
+- https://www.doctorofcredit.com/reports-lululemon-gift-cards-no-longer-trigger-american-express-platinum-statement-crediy/
