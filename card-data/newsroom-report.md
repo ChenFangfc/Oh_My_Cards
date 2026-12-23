@@ -1,12 +1,12 @@
 # Card rule change watch
 
-Generated 2026-12-22T14:27:22.921Z · window since 2026-10-31
+Generated 2026-12-23T14:10:20.004Z · window since 2026-10-31
 
 1 feed items mention a catalog card alongside change language.
 
-### (Update)[Reports] Lululemon Gift Cards No Longer Trigger American Express Platinum Statement Credit (YMMV) 
+### Amex's ChatGPT benefit now requires minimum of 2 seats Earlier this year, Amex added a benefit to the Business Platinum Card® and American Express® Business Gol
 
-- feed: Doctor of Credit · published Mon, 21 Dec 2026 17:00:32 +0000
-- cards: #9 American Express Platinum
-- signals: no longer, credit
-- https://www.doctorofcredit.com/reports-lululemon-gift-cards-no-longer-trigger-american-express-platinum-statement-crediy/
+- feed: Frequent Miler · published Tue, 22 Dec 2026 18:45:09 +0000
+- cards: #8 American Express Gold Card, #9 American Express Platinum, #56 American Express Business Gold, #57 American Express Business Platinum
+- signals: credit
+- https://frequentmiler.com/amexs-chatgpt-benefit-now-requires-minimum-of-2-seats/
